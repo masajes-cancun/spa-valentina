@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spa Valentina · Spa urbano en el centro de Cancún · 24 horas</title>
+<meta name="claude:search" content="Página web de Spa Valentina, un spa urbano abierto 24 horas en el centro de Cancún. Muestra promociones de diciembre, servicios de masajes (relajante, descontracturante, deep tissue, piedras calientes), faciales con tecnología, sauna vapor, videos de las cabinas, ubicación y botón de WhatsApp para reservar. Estilo oscuro y cálido de spa de ciudad, con verdes salvia y dorado.">
+<meta name="description" content="Spa Valentina: masajes, faciales con tecnología y sauna vapor en el centro de Cancún. Abierto las 24 horas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121513; --ink2:#1a1f1c; --ink3:#232a26;
+  --sage:#7f9a84; --sage-d:#4f6554; --sand:#efe7da; --bone:#f7f3ec;
+  --gold:#d9b878; --gold-d:#b8964f; --mute:#a9b0aa;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--ink);color:var(--sand);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;color:var(--bone)}
+h2{font-size:clamp(34px,6vw,56px);margin:10px 0 14px}
+.lead{color:var(--mute);max-width:56ch}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:transform .2s,background .2s,border-color .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#1b1a14}
+.btn-gold:hover{background:#e6c88c}
+.btn-line{border-color:rgba(239,231,218,.35);color:var(--sand)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<style>
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(18,21,19,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:rgba(239,231,218,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-size:26px;color:var(--bone);text-decoration:none;letter-spacing:.02em}
+.logo em{color:var(--gold);font-style:italic}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{text-decoration:none;font-size:14px;color:var(--sand);opacity:.85}
+.nav ul a:hover{opacity:1;color:var(--gold)}
+.nav .btn{padding:10px 18px;font-size:14px}
+@media(max-width:820px){.nav ul{display:none}}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#inicio">Spa <em>Valentina</em></a>
+    <ul>
+      <li><a href="#promos">Promos</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#vapor">Sauna vapor</a></li>
+      <li><a href="#contacto">Ubicación</a></li>
+    </ul>
+    <a class="btn btn-gold" data-wa href="#contacto">Reservar</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0 0 64px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(media/sala-verde.jpg) center 40%/cover;transform:scale(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,21,19,.55) 0%,rgba(18,21,19,.35) 35%,rgba(18,21,19,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:140px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid rgba(217,184,120,.5);border-radius:999px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);background:rgba(18,21,19,.45);backdrop-filter:blur(6px)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#7ed39a;box-shadow:0 0 0 0 rgba(126,211,154,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(126,211,154,0)}100%{box-shadow:0 0 0 0 rgba(126,211,154,0)}}
+.hero h1{font-size:clamp(52px,11vw,128px);margin:22px 0 18px;letter-spacing:-.01em}
+.hero h1 em{color:var(--gold);font-weight:400}
+.hero p{max-width:46ch;font-size:clamp(17px,2.4vw,20px);color:#e4dccd}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+</style>
+<section class="hero" id="inicio">
+  <div class="hero-bg" role="img" aria-label="Cabina de masajes con dos camillas y pared verde salvia"></div>
+  <div class="wrap">
+    <span class="badge"><i></i> Abierto las 24 horas</span>
+    <h1>Tu pausa en<br>el <em>centro</em> de Cancún</h1>
+    <p>Spa urbano de masajes, faciales con tecnología y sauna vapor. Terapeutas profesionales, damas y caballeros.</p>
+    <div class="cta">
+      <a class="btn btn-gold" data-wa href="#contacto">Reservar por WhatsApp</a>
+      <a class="btn btn-line" href="#promos">Ver promos de diciembre</a>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<style>
+.strip{background:var(--sage-d);color:var(--bone);padding:16px 0;overflow:hidden;white-space:nowrap}
+.strip .track{display:inline-flex;gap:48px;animation:slide 32s linear infinite;padding-left:48px}
+.strip span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.strip span::after{content:"✦";margin-left:48px;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="strip" aria-hidden="true">
+  <div class="track">
+    <span>24 horas</span><span>Zona centro de Cancún</span><span>Sauna vapor</span><span>Terapeutas damas y caballeros</span><span>Faciales con tecnología</span>
+    <span>24 horas</span><span>Zona centro de Cancún</span><span>Sauna vapor</span><span>Terapeutas damas y caballeros</span><span>Faciales con tecnología</span>
+  </div>
+</div>
+
+<!-- PROMOS -->
+<style>
+.promos{background:var(--ink)}
+.promo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:44px}
+.promo{background:var(--ink2);border-radius:var(--r);overflow:hidden;border:1px solid rgba(239,231,218,.08);display:flex;flex-direction:column}
+.promo img{width:100%;height:auto}
+.promo .body{padding:22px 24px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.promo h3{font-size:28px}
+.promo small{display:block;color:var(--mute);font-size:14px}
+.promo .price{font-family:var(--serif);font-size:38px;color:var(--gold);line-height:1}
+@media(max-width:760px){.promo-grid{grid-template-columns:1fr}}
+</style>
+<section class="promos" id="promos">
+  <div class="wrap">
+    <span class="eyebrow">Promo de diciembre</span>
+    <h2>Regálate un descanso</h2>
+    <p class="lead">Masaje de 50 minutos con vapor sauna y aromaterapia incluidos. Reserva tu horario cuando quieras, estamos abiertos todo el día y toda la noche.</p>
+    <div class="promo-grid">
+      <article class="promo">
+        <img src="media/promo-pareja.jpg" alt="Promo de diciembre: masaje en pareja, 50 minutos, aromaterapia y vapor sauna incluidos, $1200 pesos por pareja" loading="lazy">
+        <div class="body">
+          <div><h3>Masaje en pareja</h3><small>50 min · aromaterapia y vapor sauna</small></div>
+          <div class="price">$1,200</div>
+          <a class="btn btn-gold" data-wa="Hola, quiero reservar la promo de masaje en pareja ($1,200)" href="#contacto">Reservar</a>
+        </div>
+      </article>
+      <article class="promo">
+        <img src="media/promo-individual.jpg" alt="Promo de diciembre: masaje individual, 50 minutos, vapor sauna y aromaterapia incluidos, $600 pesos" loading="lazy">
+        <div class="body">
+          <div><h3>Masaje individual</h3><small>50 min · vapor sauna y aromaterapia</small></div>
+          <div class="price">$600</div>
+          <a class="btn btn-gold" data-wa="Hola, quiero reservar la promo de masaje individual ($600)" href="#contacto">Reservar</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<style>
+.services{background:var(--ink2)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:44px}
+.svc{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--ink3);isolation:isolate}
+.svc img,.svc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s}
+.svc:hover img,.svc:hover video{transform:scale(1.06)}
+.svc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,21,19,0) 35%,rgba(18,21,19,.92) 100%)}
+.svc .t{position:absolute;inset:auto 0 0 0;padding:22px}
+.svc h3{font-size:30px;margin-bottom:6px}
+.svc p{font-size:14px;color:#d8d0c1;line-height:1.5}
+.svc.plain{background:linear-gradient(160deg,var(--sage-d),var(--ink3))}
+.svc.plain .mark{position:absolute;top:20px;right:22px;font-family:var(--serif);font-size:64px;color:rgba(239,231,218,.18);line-height:1}
+</style>
+<section class="services" id="servicios">
+  <div class="wrap">
+    <span class="eyebrow">Servicios</span>
+    <h2>Lo que hacemos por ti</h2>
+    <p class="lead">Elige el que tu cuerpo te pide hoy. Si no sabes cuál, cuéntanos por WhatsApp y te orientamos.</p>
+    <div class="svc-grid">
+      <article class="svc"><img src="media/relajante.jpg" alt="Masaje relajante en piernas" loading="lazy"><div class="t"><h3>Relajante</h3><p>Movimientos suaves y continuos para soltar el estrés del día.</p></div></article>
+      <article class="svc"><img src="media/descontracturante.jpg" alt="Terapeuta realizando masaje descontracturante" loading="lazy"><div class="t"><h3>Descontracturante</h3><p>Presión firme para aliviar tensión en espalda, cuello y hombros.</p></div></article>
+      <article class="svc plain"><span class="mark">03</span><div class="t"><h3>Deep tissue</h3><p>Masaje profundo que trabaja las capas musculares con más intensidad.</p></div></article>
+      <article class="svc"><img src="media/piedras.jpg" alt="Masaje de piedras calientes sobre la espalda" loading="lazy"><div class="t"><h3>Piedras calientes</h3><p>Piedras volcánicas tibias que aportan calor y relajación profunda.</p></div></article>
+      <article class="svc"><img src="media/facial-foto.jpg" alt="Facial con vapor y tecnología" loading="lazy"><div class="t"><h3>Faciales con tecnología</h3><p>Cuidado facial con equipos modernos y vapor para una piel fresca.</p></div></article>
+      <article class="svc plain"><span class="mark">06</span><div class="t"><h3>Corporales</h3><p>Tratamientos corporales para cuidar y renovar tu piel. Pregunta por las opciones.</p></div></article>
+      <article class="svc"><img src="media/sauna.jpg" alt="Toallas y área de sauna vapor" loading="lazy"><div class="t"><h3>Sauna vapor</h3><p>Área de vapor para entrar en calor y relajar antes de tu masaje.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<style>
+.exp{background:var(--ink)}
+.exp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(239,231,218,.3);background:none;color:var(--sand);font-size:20px;cursor:pointer;transition:.2s}
+.arrows button:hover{border-color:var(--gold);color:var(--gold)}
+.reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding:0 max(20px,calc((100vw - 1120px)/2)) 20px;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.clip{flex:0 0 min(280px,72vw);min-width:0;scroll-snap-align:start;position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:var(--ink3)}
+.clip video{width:100%;height:100%;object-fit:cover}
+.clip figcaption{position:absolute;inset:auto 0 0 0;padding:40px 18px 18px;background:linear-gradient(180deg,transparent,rgba(18,21,19,.9));font-family:var(--serif);font-size:24px;color:var(--bone)}
+</style>
+<section class="exp" id="experiencia">
+  <div class="wrap exp-head">
+    <div>
+      <span class="eyebrow">Experiencia</span>
+      <h2>Entra y desconecta</h2>
+      <p class="lead">Un vistazo a nuestras cabinas, el vapor y el trabajo de nuestros terapeutas.</p>
+    </div>
+    <div class="arrows"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div>
+  </div>
+  <div class="reel" id="reel">
+    <figure class="clip"><video src="media/cabina.mp4" poster="media/cabina.jpg" muted loop playsinline preload="none" aria-label="Recorrido por la cabina"></video><figcaption>Nuestra cabina</figcaption></figure>
+    <figure class="clip"><video src="media/vapor.mp4" poster="media/vapor.jpg" muted loop playsinline preload="none" aria-label="Sauna vapor"></video><figcaption>Sauna vapor</figcaption></figure>
+    <figure class="clip"><video src="media/facial.mp4" poster="media/facial.jpg" muted loop playsinline preload="none" aria-label="Tratamiento con tecnología"></video><figcaption>Tecnología y cuidado</figcaption></figure>
+  </div>
+</section>
+
+<!-- VAPOR -->
+<style>
+.vapor{position:relative;overflow:hidden;background:var(--ink2)}
+.vapor .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.vapor ul{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.vapor li{padding-left:28px;position:relative;color:#d8d0c1}
+.vapor li::before{content:"";position:absolute;left:0;top:11px;width:14px;height:1px;background:var(--gold)}
+.vapor .vid{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:var(--ink3)}
+.vapor .vid video{width:100%;height:100%;object-fit:cover}
+@media(max-width:820px){.vapor .grid{grid-template-columns:1fr;gap:32px}.vapor .vid{order:-1;aspect-ratio:4/3}}
+</style>
+<section class="vapor" id="vapor">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Sauna vapor</span>
+      <h2>Calor que te suelta</h2>
+      <p class="lead">Contamos con área de sauna vapor para que llegues al masaje con el cuerpo cálido y la mente tranquila.</p>
+      <ul>
+        <li>Incluido en las promos de masaje individual y en pareja de diciembre</li>
+        <li>Toallas limpias y un espacio pensado para tu comodidad</li>
+        <li>Disponible a cualquier hora, las 24 horas</li>
+      </ul>
+      <a class="btn btn-gold" data-wa="Hola, quiero reservar masaje con sauna vapor" href="#contacto">Reservar con vapor</a>
+    </div>
+    <div class="vid"><video src="media/vapor.mp4" poster="media/vapor.jpg" muted loop playsinline preload="none" aria-label="Vapor en el área de sauna"></video></div>
+  </div>
+</section>
+
+<!-- INCLUSION -->
+<style>
+.incl{background:var(--sage-d);text-align:center}
+.incl h2{max-width:18ch;margin-inline:auto}
+.incl p{max-width:60ch;margin:0 auto;color:#e3eadf;font-size:18px}
+.incl .pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.incl .pills span{padding:10px 20px;border-radius:999px;border:1px solid rgba(247,243,236,.4);font-size:14px;color:var(--bone)}
+</style>
+<section class="incl" id="inclusion">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#f0d9a8">Nuestra esencia</span>
+    <h2>La inclusión es parte de nuestra marca</h2>
+    <p>Trabajamos con terapeutas profesionales, damas y caballeros, para que cada persona se sienta cómoda, respetada y bienvenida.</p>
+    <div class="pills"><span>Terapeutas damas</span><span>Terapeutas caballeros</span><span>Todas las personas son bienvenidas</span></div>
+  </div>
+</section>
+
+<!-- RESEÑAS -->
+<style>
+.rev{background:var(--ink);text-align:center}
+.rev .stars{color:var(--gold);font-size:28px;letter-spacing:6px;margin:14px 0 6px}
+.rev p{margin:0 auto 28px;color:var(--mute);max-width:46ch}
+</style>
+<section class="rev" id="resenas">
+  <div class="wrap">
+    <span class="eyebrow">Reseñas</span>
+    <h2>Lo que dicen de nosotros</h2>
+    <div class="stars" aria-hidden="true">★★★★★</div>
+    <p>Lee las opiniones de quienes ya nos visitaron directamente en Google.</p>
+    <a class="btn btn-line" id="reviews" target="_blank" rel="noopener" href="https://www.google.com/searchviewer/10?output=search&svid=CCYSGioYOhYweDA6MHg2NmY4ZWYwM2JlN2ViZDRiGAo&hl=es-419&gl=MX#sv=CAESzQEKuQEStgEKd0FERGJXZWJtUmVNUzZITFEtTFU0Q1k2MWdvdG10U2NPT0k3WmpDQkluZWdiMjZ0cXR1ZGVJaGtpX2M3VHlaMWxJcl9YbFNFRjN1eHJiOTEtS2JRWFVUZHJTaHpDV0RnQ3p4Zi1hdUhSVDROWUhGNVZraHJVYUZrEhdUSHdjYV9XbE5OdWxxdHNQaGMySW1BYxoiQUhOMEU3RWtlTGlLM1RqaWxwMjFuUGgtM3BBZF9aQXc0URIEODA1MRoBMyoAMAA4AUAAGAAg5teS2gZKAhAB">Ver reseñas en Google ↗</a>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<style>
+.contact{background:var(--ink2)}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+.card{background:var(--ink3);border:1px solid rgba(239,231,218,.08);border-radius:var(--r);padding:34px}
+.rows{display:grid;gap:22px;margin:26px 0 30px}
+.rows b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:2px;font-weight:600}
+.rows span{font-size:18px;color:var(--bone)}
+.contact .btns{display:flex;flex-wrap:wrap;gap:12px}
+.mapbox{border-radius:var(--r);overflow:hidden;min-height:340px;position:relative;background:url(media/sala-verde.jpg) center/cover}
+.mapbox::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,21,19,.5),rgba(18,21,19,.85))}
+.mapbox .in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;gap:18px}
+.mapbox h3{font-size:36px}
+.pin{width:54px;height:54px;border-radius:50%;background:var(--gold);color:#1b1a14;display:grid;place-items:center;font-size:24px}
+@media(max-width:820px){.contact .grid{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contacto">
+  <div class="wrap grid">
+    <div class="card">
+      <span class="eyebrow">Reserva</span>
+      <h2>Te esperamos</h2>
+      <div class="rows">
+        <div><b>Horario</b><span>Abierto las 24 horas, todos los días</span></div>
+        <div><b>Ubicación</b><span>Zona centro, Cancún, Quintana Roo</span></div>
+        <div><b>WhatsApp</b><span id="phone">+52 998 307 9959</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn btn-gold" data-wa href="#contacto">Reservar por WhatsApp</a>
+        <a class="btn btn-line" href="https://maps.app.goo.gl/8TtJGkxXzPhLvdJw8?g_st=ic" target="_blank" rel="noopener">Cómo llegar ↗</a>
+      </div>
+    </div>
+    <div class="mapbox">
+      <div class="in">
+        <div class="pin" aria-hidden="true">⌖</div>
+        <h3>En el corazón de Cancún</h3>
+        <a class="btn btn-gold" href="https://maps.app.goo.gl/8TtJGkxXzPhLvdJw8?g_st=ic" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<style>
+footer{background:var(--ink);padding:40px 0 100px;text-align:center;border-top:1px solid rgba(239,231,218,.08)}
+footer .logo{font-size:30px}
+footer p{color:var(--mute);font-size:14px;margin-top:8px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;height:30px;fill:#fff}
+</style>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#inicio">Spa <em>Valentina</em></a>
+    <p>Spa urbano · Zona centro, Cancún · 24 horas</p>
+    <p>© <span id="yr">2026</span> Spa Valentina. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<a class="fab" data-wa href="#contacto" aria-label="Reservar por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.2.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.8 1.500 5.800 1.500h0c6.900 0 12.500-5.600 12.500-12.500S22.900 3 16 3zm0 22.900c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.400 1.100 1.200-4.300-.3-.4a10.300 10.300 0 0 1-1.600-5.500C5.400 9.800 10.200 5 16 5s10.600 4.800 10.600 10.600S21.800 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-2.500-1.500 9.400 9.400 0 0 1-1.700-2.200c-.2-.3 0-.5.100-.6l.5-.6.300-.5c.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.400 1.100 2.800 1.200 3c.2.200 2.100 3.200 5.100 4.500 2.900 1.100 2.900.8 3.400.7.600-.1 1.900-.8 2.100-1.500.3-.7.300-1.400.2-1.500l-.6-.3z"/></svg>
+</a>
+
+<script>
+// Número de WhatsApp de Spa Valentina (con código de país 52, sin + ni espacios)
+var WA_NUMBER = "529983079959";
+var WA_TEXT = "Hola, quiero reservar en Spa Valentina";
+
+document.querySelectorAll('[data-wa]').forEach(function(a){
+  var t = a.getAttribute('data-wa') || WA_TEXT;
+  a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(t);
+  a.target = "_blank"; a.rel = "noopener";
+});
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+var nav = document.getElementById('nav');
+function onScroll(){ nav.classList.toggle('solid', window.scrollY > 40); }
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+// Reproducir videos solo cuando están a la vista
+var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce && 'IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var v = e.target;
+      if(e.isIntersecting){ var p = v.play(); if(p && p.catch) p.catch(function(){}); }
+      else v.pause();
+    });
+  }, {threshold:.35});
+  document.querySelectorAll('video').forEach(function(v){ io.observe(v); });
+}
+
+// Carrusel
+var reel = document.getElementById('reel');
+function step(d){ reel.scrollBy({left: d * (reel.querySelector('.clip').offsetWidth + 18), behavior:'smooth'}); }
+document.getElementById('prev').onclick = function(){ step(-1); };
+document.getElementById('next').onclick = function(){ step(1); };
+reel.addEventListener('keydown', function(e){ if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); });
+reel.tabIndex = 0;
+</script>
+</body>
+</html>
